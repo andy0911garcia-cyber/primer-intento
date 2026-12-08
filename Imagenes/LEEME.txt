@@ -1,0 +1,23 @@
+IMÁGENES PARA DENTALAB
+
+Coloca en esta carpeta tus fotografías JPG con estos nombres exactos:
+
+imagen1.jpg  - Fotografía principal: especialista trabajando en una restauración dental.
+imagen2.jpg  - Corona dental.
+imagen3.jpg  - Carillas o restauraciones estéticas.
+imagen4.jpg  - Prótesis sobre implantes.
+imagen5.jpg  - Diseño digital CAD/CAM en computadora.
+imagen6.jpg  - Prótesis removible.
+imagen7.jpg  - Modelos dentales o impresión 3D.
+imagen8.jpg  - Equipo de DENTALAB o fotografía del laboratorio.
+imagen9.jpg  - Restauración dental terminada.
+imagen10.jpg - Proceso de diseño digital.
+imagen11.jpg - Detalle de una prótesis dental.
+imagen12.jpg - Especialista trabajando en laboratorio.
+imagen13.jpg - Maquinaria o tecnología dental.
+
+IMPORTANTE:
+- Usa los nombres exactamente como aparecen arriba.
+- Las imágenes deben estar en formato JPG.
+- No cambies la estructura de carpetas.
+- Si todavía no tienes las fotos, puedes subir primero la página; los espacios de imagen quedarán vacíos hasta agregarlas.
